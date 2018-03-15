@@ -20,12 +20,12 @@ Every campaign is tracked on Google Analytics at the Campaign Source / Medium / 
 In order to allow Google Analytics to track the campaign, you need to create a dedicated URL per campaign using the CAMPAIGN URL GENERATOR : https://ga-dev-tools.appspot.com/campaign-url-builder/ , and use this URL as the destination URL for both Facebook and Adwords campaigns.
 
 Use the following rules to fill in each field :
-**Website URL** : page of the website to which you wish to direct the user (ex. www.homepay.fr)
-**Campaign Source** : Facebook or Google
-**Campaign Medium** : Facebook Ads or Adwords
-**Name** : should be structured as Target population,Message,Objective,Page,Time period (ex. Seller,Acquisition,Liquidity,Home page,Mar 2018)
-**Campaign Term** : all keywords used or target audience selected separated by commas (ex. 25-30,Toulouse,Like Immobilier or Vendre cher,Vendre vite,Vente rapide)
-**Campaign Content** : short description of the content used - title, message or image (ex. 'vendez vite')
+* **Website URL** : page of the website to which you wish to direct the user (ex. www.homepay.fr)
+* **Campaign Source** : Facebook or Google
+* **Campaign Medium** : Facebook Ads or Adwords
+* **Name** : should be structured as Target population,Message,Objective,Page,Time period (ex. Seller,Acquisition,Liquidity,Home page,Mar 2018)
+* **Campaign Term** : all keywords used or target audience selected separated by commas (ex. 25-30,Toulouse,Like Immobilier or Vendre cher,Vendre vite,Vente rapide)
+* **Campaign Content** : short description of the content used - title, message or image (ex. 'vendez vite')
 
 For a campaign on Facebook directing to the about page of homepay.fr, for young people living in Toulouse, who like Immobilier and using a image of a boat, it's tracking parameters should be: 
 Facebook / Facebook Ads / Seller,Acquisition,Liquidity,Home page,Mar 2018 / 25-30,Toulouse,Like immobilier / Boat
