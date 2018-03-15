@@ -1,8 +1,8 @@
 # Content
-**0. Objectives
-1. Tracking
-2. Facebook Ads
-3. AdWords Ads**
+**0. Objectives**
+**1. Tracking**
+**2. Facebook Ads**
+**3. AdWords Ads**
 
 ***
 
