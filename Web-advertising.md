@@ -26,6 +26,8 @@ Use the following rules to fill in each field :
 * **Name** : should be structured as Target population,Message,Objective,Page,Time period (ex. Seller,Acquisition,Liquidity,Home page,Mar 2018)
 * **Campaign Term** : all keywords used or target audience selected separated by commas (ex. 25-30,Toulouse,Like Immobilier or Vendre cher,Vendre vite,Vente rapide)
 * **Campaign Content** : short description of the content used - title, message or image (ex. 'vendez vite')
+* If you want to test you campaign link and don't want for it to be tracked on Analytics, add Test at the beginning of the Campaign name (remove it when you are ready)
+
 
 For a test campaign on Facebook directing to the about page of homepay.fr, for young people living in Toulouse, who like Immobilier and using a image of a boat, it's tracking parameters should be: 
 Facebook / Facebook Ads / Test,Seller,Acquisition,Liquidity,Home page,Mar 2018 / 25-30,Toulouse,Like immobilier / Boat
