@@ -23,7 +23,7 @@ Use the following rules to fill in each field :
 * **Website URL** : page of the website to which you wish to direct the user (ex. www.homepay.fr)
 * **Campaign Source** : Facebook or Google
 * **Campaign Medium** : Facebook Ads or Adwords
-* **Name** : should be structured as Target population,Message,Objective,Page,Time period (ex. Seller,Acquisition,Liquidity,Home page,Mar 2018)
+* **Name** : should be structured as Target population,Objective,Message,Page,Time period (ex. Seller,Acquisition,Liquidity,Home page,Mar 2018)
 * **Campaign Term** : all keywords used or target audience selected separated by commas (ex. 25-30,Toulouse,Like Immobilier or Vendre cher,Vendre vite,Vente rapide)
 * **Campaign Content** : short description of the content used - title, message or image (ex. 'vendez vite')
 * If you want to test you campaign link and don't want for it to be tracked on Analytics, add Test at the beginning of the Campaign name (remove it when you are ready)
