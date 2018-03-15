@@ -28,7 +28,7 @@ Use the following rules to fill in each field :
 * **Campaign Content** : short description of the content used - title, message or image (ex. 'vendez vite')
 
 For a test campaign on Facebook directing to the about page of homepay.fr, for young people living in Toulouse, who like Immobilier and using a image of a boat, it's tracking parameters should be: 
-Facebook / Facebook Ads / Seller,Acquisition,Liquidity,Home page,Mar 2018 / 25-30,Toulouse,Like immobilier / Boat
+Facebook / Facebook Ads / Test,Seller,Acquisition,Liquidity,Home page,Mar 2018 / 25-30,Toulouse,Like immobilier / Boat
 
 and the URL : 
-https://www.homepay.fr/?utm_source=Facebook&utm_medium=Facebook%20ads&utm_campaign=Test%2CAcquisition%2CLiquidity%2CHome%20page%2CMar%202018&utm_term=25-30%2CToulouse%2CLike%20immobilier&utm_content=boat
+https://www.homepay.fr/?utm_source=Facebook&utm_medium=Facebook%20ads&utm_campaign=Test%Seller%2CAcquisition%2CLiquidity%2CHome%20page%2CMar%202018&utm_term=25-30%2CToulouse%2CLike%20immobilier&utm_content=boat
