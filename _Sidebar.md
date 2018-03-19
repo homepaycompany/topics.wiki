@@ -10,5 +10,5 @@
 [3.1-Product-roadmap](https://github.com/homepaycompany/topics/wiki/3.1-Product-roadmap)
 
 ## 4. Business
-[4.1 Web advertising] (https://github.com/homepaycompany/topics/wiki/4.1-Web-advertising)
-[4.2 Sellers interview] (https://github.com/homepaycompany/topics/wiki/4.2-Sellers-interview)
+[4.1 Web advertising](https://github.com/homepaycompany/topics/wiki/4.1-Web-advertising)
+[4.2 Sellers interview](https://github.com/homepaycompany/topics/wiki/4.2-Sellers-interview)
